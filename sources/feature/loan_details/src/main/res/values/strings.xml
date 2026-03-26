@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loan_details_screen_interests_rate">%s%% annual interest</string>
+    <string name="loan_details_screen_amount_millions">%s mln</string>
+    <string name="loan_details_screen_maximum_amount">Maximum loan amount</string>
+    <string name="loan_details_screen_max_duration_title">Duration</string>
+    <string name="loan_details_screen_about_central_bank_credits_title">About direct financing from the Central Bank of Russia</string>
+    <string name="loan_details_screen_about_central_bank_credits_text">
+        The direct financing project provides access to loans with transparent terms,
+        low interest rates, and minimal fees. All applications are processed under a unified
+        standard, simplifying paperwork and speeding up the receipt of funds.
+        Transparency and a single format make the process safe and convenient for all citizens.</string>
+    <string name="loan_details_screen_annuity_title">Annuity payment</string>
+    <string name="loan_details_screen_annuity_description">
+        Equal monthly payments for the entire loan term
+    </string>
+    <string name="loan_details_screen_differentiated_title">Differentiated payment</string>
+    <string name="loan_details_screen_differentiated_description">
+        Payment amount decreases over time
+    </string>
+    <string name="loan_details_screen_order_button">Apply now</string>
+</resources>

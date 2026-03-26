@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loan_calculator_amount">Сумма займа: %s</string>
+    <string name="annuity_loan_calculator_monthly_payment">Ежемесячный платеж</string>
+    <string name="differentiated_loan_calculator_first_payment">Первый платеж</string>
+    <string name="differentiated_loan_calculator_last_payment">Последний платеж</string>
+</resources>

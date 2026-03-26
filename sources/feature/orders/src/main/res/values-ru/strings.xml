@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="orders_screen_import_error_wrong_file">Не удалось прочитать файл</string>
+    <string name="orders_screen_import_error_already_exists">Заявка уже добавлена</string>
+    <string name="orders_screen_no_orders">Заявок пока нет</string>
+    <string name="orders_screen_new_order">Новая</string>
+    <string name="orders_screen_export_title">Экспорт</string>
+    <string name="orders_screen_delete_title">Удалить</string>
+    <string name="orders_screen_consumer_loan_filter">Потребительский кредит</string>
+    <string name="orders_screen_mortgage_loan_filter">Ипотека</string>
+    <string name="orders_screen_car_loan_filter">Автокредит</string>
+    <string name="orders_screen_credit_card_filter">Кредитная карта</string>
+    <string name="orders_screen_leasing_filter">Лизинг</string>
+    <string name="orders_screen_consumer_loan_order">Заявка на потребительский кредит</string>
+    <string name="orders_screen_mortgage_loan_order">Заявка на ипотеку</string>
+    <string name="orders_screen_car_loan_order">Заявка на автокредит</string>
+    <string name="orders_screen_credit_card_order">Заявка на получение кредитной карты</string>
+    <string name="orders_screen_leasing_order">Заявка на лизинг</string>
+    <string name="orders_screen_order_creation_date">От %s</string>
+</resources>

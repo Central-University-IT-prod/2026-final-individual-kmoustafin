@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="order_export_bottom_sheet_file_type_selector_title">Select file type</string>
+    <string name="order_export_bottom_sheet_file_type_selector_json">.json</string>
+    <string name="order_export_bottom_sheet_file_type_selector_csv">.csv</string>
+    <string name="order_export_bottom_sheet_error">Upload error</string>
+    <string name="order_export_bottom_sheet_success">File saved to Downloads</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="11">
+      <module name="LoanHub.buildSrc" target="21" />
+      <module name="LoanHub.buildSrc.main" target="21" />
+      <module name="LoanHub.buildSrc.test" target="21" />
+      <module name="LoanHub.sources.common.auth" target="21" />
+      <module name="LoanHub.sources.common.layouts" target="21" />
+      <module name="LoanHub.sources.common.money" target="21" />
+      <module name="LoanHub.sources.common.money.main" target="21" />
+      <module name="LoanHub.sources.common.money.test" target="21" />
+      <module name="LoanHub.sources.common.order_export" target="21" />
+      <module name="LoanHub.sources.core.loans.test" target="21" />
+      <module name="LoanHub.sources.core.mvi.test" target="21" />
+      <module name="LoanHub.sources.core.network.test" target="21" />
+      <module name="LoanHub.sources.core.sdui" target="21" />
+      <module name="LoanHub.sources.core.serialization.main" target="21" />
+      <module name="LoanHub.sources.core.serialization.test" target="21" />
+      <module name="LoanHub.sources.feature.loan_calculator" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

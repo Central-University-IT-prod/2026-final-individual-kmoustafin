@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="order_form_screen_continue_button">Submit</string>
+    <string name="order_form_screen_title">Application</string>
+    <string name="order_form_screen_uncompleted_error">All fields must be filled</string>
+    <string name="order_form_screen_passport_page_title">Passport information</string>
+    <string name="order_form_screen_personal_info_page_title">Personal information</string>
+    <string name="order_form_screen_personal_info_contacts_title">Contacts</string>
+    <string name="order_form_screen_personal_info_employer_title">Workplace</string>
+    <string name="order_form_screen_personal_info_property_title">Income and property</string>
+    <string name="order_form_screen_loan_info_page_title">Loan information</string>
+    <string name="order_form_screen_passport_full_name_placeholder">Full Name</string>
+    <string name="order_form_screen_passport_first_name_placeholder">First Name</string>
+    <string name="order_form_screen_passport_second_name_placeholder">Last Name</string>
+    <string name="order_form_screen_passport_patronymic_name_placeholder">Middle Name</string>
+    <string name="order_form_screen_passport_issued_by_placeholder">Issued by</string>
+    <string name="order_form_screen_passport_series_placeholder">Series</string>
+    <string name="order_form_screen_passport_number_placeholder">Number</string>
+    <string name="order_form_screen_passport_division_code_placeholder">Division code</string>
+    <string name="order_form_screen_passport_issue_date_placeholder">Issue date</string>
+    <string name="order_form_screen_passport_registration_address_placeholder">Registration address</string>
+    <string name="order_form_screen_passport_inn_placeholder">TIN</string>
+    <string name="order_form_screen_passport_snils_placeholder">SNILS</string>
+    <string name="order_form_screen_email_placeholder">Email</string>
+    <string name="order_form_screen_phone_number_placeholder">Phone</string>
+    <string name="order_form_screen_postal_code_placeholder">Postal code</string>
+    <string name="order_form_screen_employer_name_placeholder">Employer name</string>
+    <string name="order_form_screen_employer_inn_placeholder">Employer TIN</string>
+    <string name="order_form_screen_monthly_income_placeholder">Monthly income</string>
+    <string name="order_form_screen_loan_amount_placeholder">Loan amount</string>
+    <string name="order_form_screen_loan_maximum_amount_conversion_hint">Maximum amount - %s. If the amount exceeds the limit when converted to rubles on the application review date, the application will be rejected.</string>
+    <string name="order_form_screen_loan_maximum_amount_hint">Maximum amount - %s</string>
+    <string name="order_form_screen_loan_facility_to_buy_placeholder">Property address</string>
+    <string name="order_form_screen_loan_vehicle_to_buy_placeholder">Car make</string>
+    <string name="order_form_screen_loan_leasing_goal_placeholder">Leasing goal</string>
+    <string name="order_form_screen_loan_calculator_title">Payment calculator</string>
+</resources>

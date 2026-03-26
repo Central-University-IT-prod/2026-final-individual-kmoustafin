@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="orders_screen_import_error_wrong_file">Incorrect file</string>
+    <string name="orders_screen_import_error_already_exists">Application already exists</string>
+    <string name="orders_screen_no_orders">No applications yet</string>
+    <string name="orders_screen_new_order">New</string>
+    <string name="orders_screen_export_title">Export</string>
+    <string name="orders_screen_delete_title">Delete</string>
+    <string name="orders_screen_consumer_loan_filter">Consumer loan</string>
+    <string name="orders_screen_mortgage_loan_filter">Mortgage</string>
+    <string name="orders_screen_car_loan_filter">Car loan</string>
+    <string name="orders_screen_credit_card_filter">Credit card</string>
+    <string name="orders_screen_leasing_filter">Leasing</string>
+    <string name="orders_screen_consumer_loan_order">Consumer loan application</string>
+    <string name="orders_screen_mortgage_loan_order">Mortgage application</string>
+    <string name="orders_screen_car_loan_order">Car loan application</string>
+    <string name="orders_screen_credit_card_order">Credit card application</string>
+    <string name="orders_screen_leasing_order">Leasing application</string>
+    <string name="orders_screen_order_creation_date">From %s</string>
+</resources>

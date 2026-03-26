@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loan_type_consumer">Consumer loan</string>
+    <string name="loan_type_mortgage">Mortgage</string>
+    <string name="loan_type_car">Car loan</string>
+    <string name="loan_type_credit_card">Credit card</string>
+    <string name="loan_type_leasing">Leasing</string>
+</resources>

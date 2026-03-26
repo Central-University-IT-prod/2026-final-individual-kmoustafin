@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="order_preview_screen_success_title">Заявка создана</string>
+    <string name="order_preview_screen_your_order">Ваша заявка</string>
+    <string name="order_preview_screen_to_orders_screen">Закрыть</string>
+    <string name="order_preview_screen_full_name">ФИО</string>
+    <string name="order_preview_screen_first_name">Имя</string>
+    <string name="order_preview_screen_second_name">Фамилия</string>
+    <string name="order_preview_screen_patronymic_name">Отчество</string>
+    <string name="order_preview_screen_passport_issued_by">Кем выдан</string>
+    <string name="order_preview_screen_passport_series">Серия паспорта</string>
+    <string name="order_preview_screen_passport_number">Номер паспорта</string>
+    <string name="order_preview_screen_passport_division_code">Код подразделения</string>
+    <string name="order_preview_screen_passport_issue_date">Дата выдачи</string>
+    <string name="order_preview_screen_registration_address">Адрес регистрации</string>
+    <string name="order_preview_screen_inn">ИНН</string>
+    <string name="order_preview_screen_snils">СНИЛС</string>
+    <string name="order_preview_screen_email">Email</string>
+    <string name="order_preview_screen_phone_number">Телефон</string>
+    <string name="order_preview_screen_postal_code">Почтовый индекс</string>
+    <string name="order_preview_screen_employer_name">Наименование работодателя</string>
+    <string name="order_preview_screen_employer_inn">ИНН работодателя</string>
+    <string name="order_preview_screen_monthly_income">Ежемесячный доход</string>
+    <string name="order_preview_screen_loan_amount">Сумма займа</string>
+    <string name="order_preview_screen_loan_duration_years">Срок займа (лет)</string>
+    <string name="order_preview_screen_leasing_goal">Цель лизинга</string>
+    <string name="order_preview_screen_facility_to_buy">Адрес объекта покупки</string>
+    <string name="order_preview_screen_vehicle_to_buy">Марка автомобиля</string>
+</resources>

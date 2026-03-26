@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="order_details_created_at_title">Заявка от %s</string>
+    <string name="order_details_delete">Удалить заявку</string>
+    <string name="order_details_approval_chance_high">Высокая</string>
+    <string name="order_details_approval_chance_medium">Средняя</string>
+    <string name="order_details_approval_chance_low">Низкая</string>
+    <string name="order_details_approval_chance_title">Вероятность подтверждения</string>
+    <string name="order_details_screen_your_order">Сравнение заявок</string>
+    <string name="order_details_screen_created_at">Время создания</string>
+    <string name="order_details_screen_current">%s (выбрана)</string>
+    <string name="order_details_screen_full_name">ФИО</string>
+    <string name="order_details_screen_first_name">Имя</string>
+    <string name="order_details_screen_second_name">Фамилия</string>
+    <string name="order_details_screen_patronymic_name">Отчество</string>
+    <string name="order_details_screen_passport_issued_by">Кем выдан</string>
+    <string name="order_details_screen_passport_series">Серия паспорта</string>
+    <string name="order_details_screen_passport_number">Номер паспорта</string>
+    <string name="order_details_screen_passport_division_code">Код подразделения</string>
+    <string name="order_details_screen_passport_issue_date">Дата выдачи</string>
+    <string name="order_details_screen_registration_address">Адрес регистрации</string>
+    <string name="order_details_screen_inn">ИНН</string>
+    <string name="order_details_screen_snils">СНИЛС</string>
+    <string name="order_details_screen_email">Email</string>
+    <string name="order_details_screen_phone_number">Телефон</string>
+    <string name="order_details_screen_postal_code">Почтовый индекс</string>
+    <string name="order_details_screen_employer_name">Наименование работодателя</string>
+    <string name="order_details_screen_employer_inn">ИНН работодателя</string>
+    <string name="order_details_screen_monthly_income">Ежемесячный доход</string>
+    <string name="order_details_screen_loan_amount">Сумма займа</string>
+    <string name="order_details_screen_loan_duration_years">Срок займа (лет)</string>
+    <string name="order_details_screen_leasing_goal">Цель лизинга</string>
+    <string name="order_details_screen_facility_to_buy">Адрес объекта покупки</string>
+    <string name="order_details_screen_vehicle_to_buy">Марка автомобиля</string>
+</resources>

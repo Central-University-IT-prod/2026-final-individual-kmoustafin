@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loan_type_consumer">Потребительский кредит</string>
+    <string name="loan_type_mortgage">Ипотека</string>
+    <string name="loan_type_car">Кредит на авто</string>
+    <string name="loan_type_credit_card">Кредитная карта</string>
+    <string name="loan_type_leasing">Лизинг</string>
+</resources>

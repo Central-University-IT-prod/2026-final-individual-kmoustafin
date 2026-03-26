@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="analytics_screen_loading_error_title">Произошла ошибка</string>
+    <string name="analytics_screen_loading_error_description">Проверьте подключение к сети</string>
+    <string name="analytics_screen_loading_error_button_text">Попробовать снова</string>
+    <string name="analytics_screen_key_rate_percent">%.1f%%</string>
+    <string name="analytics_screen_key_rate_title">Ключевая ставка</string>
+    <string name="analytics_screen_loan_risks_title">Оценка ставок по кредитам</string>
+    <string name="analytics_screen_loan_risks_description">Алгоритм оценивает условия кредита относительно ключевой ставки ЦБ</string>
+    <string name="analytics_screen_loan_risk_low">Низкие риски</string>
+    <string name="analytics_screen_loan_risk_medium">Умеренные риски</string>
+    <string name="analytics_screen_loan_risk_high">Высокие риски</string>
+    <string name="analytics_screen_loan_rate_percent">> %.1f%%</string>
+</resources>

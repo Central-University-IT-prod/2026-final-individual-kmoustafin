@@ -1,0 +1,44 @@
+image: mobiledevops/android-sdk-image:34.0.0
+
+stages:
+  - static
+  - build
+  - distribute
+
+cache:
+  paths:
+    - .gradle/
+    - build/
+
+detekt:
+  stage: static
+  script:
+    - ./gradlew detekt
+  artifacts:
+    when: always
+    paths:
+      - build/reports/detekt/
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+    - if: '$CI_COMMIT_BRANCH == "develop"'
+
+build_debug:
+  stage: build
+  script:
+    - ./gradlew assembleDebug
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "develop"'
+  artifacts:
+    paths:
+      - app/build/outputs/apk/debug/*.apk
+
+build_release:
+  stage: build
+  script:
+    - ./gradlew assembleRelease -Pandroid.injected.signing.store.file=/dev/null
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+  artifacts:
+    paths:
+      - app/build/outputs/apk/release/*.apk

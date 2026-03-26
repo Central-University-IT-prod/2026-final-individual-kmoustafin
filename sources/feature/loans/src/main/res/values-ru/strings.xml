@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loans_screen_list_title">Доступные кредиты</string>
+    <string name="loans_screen_interests_rate_badge_text">Ставка %s%%</string>
+    <string name="loans_screen_maximum_amount">До %s</string>
+</resources>

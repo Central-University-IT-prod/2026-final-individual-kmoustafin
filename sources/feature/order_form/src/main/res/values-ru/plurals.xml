@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="loan_calculator_duration">
+        <item quantity="one">Срок: %d год</item>
+        <item quantity="few">Срок: %d года</item>
+        <item quantity="many">Срок: %d лет</item>
+        <item quantity="other">Срок: %d лет</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="loan_details_screen_max_duration_text">
+        <item quantity="one">%d year</item>
+        <item quantity="other">Up to %d years</item>
+    </plurals>
+</resources>

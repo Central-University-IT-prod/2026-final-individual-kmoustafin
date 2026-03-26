@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="order_form_screen_continue_button">Отправить</string>
+    <string name="order_form_screen_title">Заявка</string>
+    <string name="order_form_screen_uncompleted_error">Нужно заполнить все поля</string>
+    <string name="order_form_screen_passport_page_title">Паспортные данные</string>
+    <string name="order_form_screen_personal_info_page_title">Личные данные</string>
+    <string name="order_form_screen_personal_info_contacts_title">Контакты</string>
+    <string name="order_form_screen_personal_info_employer_title">Место работы</string>
+    <string name="order_form_screen_personal_info_property_title">Доход и имущество</string>
+    <string name="order_form_screen_loan_info_page_title">Данные о кредите</string>
+    <string name="order_form_screen_passport_full_name_placeholder">ФИО</string>
+    <string name="order_form_screen_passport_first_name_placeholder">Имя</string>
+    <string name="order_form_screen_passport_second_name_placeholder">Фамилия</string>
+    <string name="order_form_screen_passport_patronymic_name_placeholder">Отчество</string>
+    <string name="order_form_screen_passport_issued_by_placeholder">Кем выдан</string>
+    <string name="order_form_screen_passport_series_placeholder">Серия</string>
+    <string name="order_form_screen_passport_number_placeholder">Номер</string>
+    <string name="order_form_screen_passport_division_code_placeholder">Код подразделения</string>
+    <string name="order_form_screen_passport_issue_date_placeholder">Дата выдачи</string>
+    <string name="order_form_screen_passport_registration_address_placeholder">Адрес регистрации</string>
+    <string name="order_form_screen_passport_inn_placeholder">ИНН</string>
+    <string name="order_form_screen_passport_snils_placeholder">СНИЛС</string>
+    <string name="order_form_screen_email_placeholder">Email</string>
+    <string name="order_form_screen_phone_number_placeholder">Телефон</string>
+    <string name="order_form_screen_postal_code_placeholder">Почтовый индекс</string>
+    <string name="order_form_screen_employer_name_placeholder">Наименование работодателя</string>
+    <string name="order_form_screen_employer_inn_placeholder">ИНН работодателя</string>
+    <string name="order_form_screen_monthly_income_placeholder">Ежемесячный доход</string>
+    <string name="order_form_screen_loan_amount_placeholder">Сумма займа</string>
+    <string name="order_form_screen_loan_maximum_amount_conversion_hint">Максимальная сумма - %s. Если при конвертации в рубли на дату рассмотрения заявки сумма превысит лимит, заявка будет отклонена.</string>
+    <string name="order_form_screen_loan_maximum_amount_hint">Максимальная сумма - %s</string>
+    <string name="order_form_screen_loan_facility_to_buy_placeholder">Адрес объекта покупки</string>
+    <string name="order_form_screen_loan_vehicle_to_buy_placeholder">Марка автомобиля</string>
+    <string name="order_form_screen_loan_leasing_goal_placeholder">Цель лизинга</string>
+    <string name="order_form_screen_loan_calculator_title">Калькулятор платежей</string>
+</resources>

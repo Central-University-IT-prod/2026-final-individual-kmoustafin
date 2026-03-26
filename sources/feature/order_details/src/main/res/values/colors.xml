@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="order_approval_chance_green">#339149</color>
+    <color name="order_approval_chance_yellow">#cca52f</color>
+    <color name="order_approval_chance_red">#a83131</color>
+</resources>

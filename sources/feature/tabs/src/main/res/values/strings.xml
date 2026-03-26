@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loans_tab_name">Loans</string>
+    <string name="analytics_tab_name">Analytics</string>
+    <string name="orders_tab_name">My applications</string>
+</resources>

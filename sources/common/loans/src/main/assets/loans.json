@@ -1,0 +1,50 @@
+[
+  {
+    "type": "CONSUMER",
+    "nameKey": "loan_type_consumer",
+    "maximumAmountRub": "200000",
+    "maximumDurationYears": 5,
+    "interestRate": 13.0,
+    "paymentType": "ANNUITY",
+    "imageKey": "consumer_loan_image",
+    "colorHex": "#FFC64B"
+  },
+  {
+    "type": "MORTGAGE",
+    "nameKey": "loan_type_mortgage",
+    "maximumAmountRub": "6000000",
+    "maximumDurationYears": 30,
+    "interestRate": 8.5,
+    "paymentType": "ANNUITY",
+    "imageKey": "mortgage_loan_image",
+    "colorHex": "#5164DF"
+  },
+  {
+    "type": "CAR",
+    "nameKey": "loan_type_car",
+    "maximumAmountRub": "1500000",
+    "maximumDurationYears": 7,
+    "interestRate": 9.5,
+    "paymentType": "ANNUITY",
+    "imageKey": "car_loan_image",
+    "colorHex": "#B12022"
+  },
+  {
+    "type": "CREDIT_CARD",
+    "nameKey": "loan_type_credit_card",
+    "interestRate": 19.9,
+    "paymentType": "DIFFERENTIATED",
+    "imageKey": "credit_card_loan_image",
+    "colorHex": "#20B15A"
+  },
+  {
+    "type": "LEASING",
+    "nameKey": "loan_type_leasing",
+    "maximumAmountRub": "5000000",
+    "maximumDurationYears": 5,
+    "interestRate": 17.5,
+    "paymentType": "ANNUITY",
+    "imageKey": "leasing_loan_image",
+    "colorHex": "#51CADF"
+  }
+]

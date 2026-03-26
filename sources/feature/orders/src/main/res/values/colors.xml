@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="orders_screen_import_warning">#FFC64B</color>
+    <color name="orders_screen_import_error">#FF5757</color>
+</resources>

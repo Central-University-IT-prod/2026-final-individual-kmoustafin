@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loan_details_screen_interests_rate">Ставка %s%% годовых</string>
+    <string name="loan_details_screen_amount_millions">%s млн</string>
+    <string name="loan_details_screen_maximum_amount">Максимальная сумма займа</string>
+    <string name="loan_details_screen_max_duration_title">Длительность</string>
+    <string name="loan_details_screen_about_central_bank_credits_title">О прямом финансировании от ЦБ РФ</string>
+    <string name="loan_details_screen_about_central_bank_credits_text">
+        Проект прямого финансирования обеспечивает доступ к кредитам с прозрачными условиями,
+        низкой процентной ставкой и минимальными комиссиями. Все заявки обрабатываются через единый
+        стандарт, что упрощает оформление и повышает скорость получения средств.
+        Прозрачность и единый формат делают процесс безопасным и удобным для всех граждан.</string>
+    <string name="loan_details_screen_annuity_title">Аннуитетный платеж</string>
+    <string name="loan_details_screen_annuity_description">
+        Равные ежемесячные выплаты на весь срок кредита
+    </string>
+    <string name="loan_details_screen_differentiated_title">Дифференцированный платеж</string>
+    <string name="loan_details_screen_differentiated_description">
+        Сумма платежа уменьшается со временем
+    </string>
+    <string name="loan_details_screen_order_button">Подать заявку</string>
+</resources>

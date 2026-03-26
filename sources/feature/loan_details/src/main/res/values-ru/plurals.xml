@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="loan_details_screen_max_duration_text">
+        <item quantity="one">%d год</item>
+        <item quantity="few">До %d лет</item>
+        <item quantity="many">До %d лет</item>
+        <item quantity="other">До %d лет</item>
+    </plurals>
+</resources>

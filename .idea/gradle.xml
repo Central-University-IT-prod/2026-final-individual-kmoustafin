@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/detekt_rules" />
+            <option value="$PROJECT_DIR$/sources" />
+            <option value="$PROJECT_DIR$/sources/common" />
+            <option value="$PROJECT_DIR$/sources/common/ai" />
+            <option value="$PROJECT_DIR$/sources/common/currency" />
+            <option value="$PROJECT_DIR$/sources/common/hints" />
+            <option value="$PROJECT_DIR$/sources/common/loan_calculator" />
+            <option value="$PROJECT_DIR$/sources/common/loans" />
+            <option value="$PROJECT_DIR$/sources/common/orders" />
+            <option value="$PROJECT_DIR$/sources/common/sdui" />
+            <option value="$PROJECT_DIR$/sources/common/suggestions" />
+            <option value="$PROJECT_DIR$/sources/common/table" />
+            <option value="$PROJECT_DIR$/sources/core" />
+            <option value="$PROJECT_DIR$/sources/core/database" />
+            <option value="$PROJECT_DIR$/sources/core/file_manager" />
+            <option value="$PROJECT_DIR$/sources/core/loans" />
+            <option value="$PROJECT_DIR$/sources/core/money" />
+            <option value="$PROJECT_DIR$/sources/core/mvi" />
+            <option value="$PROJECT_DIR$/sources/core/network" />
+            <option value="$PROJECT_DIR$/sources/core/serialization" />
+            <option value="$PROJECT_DIR$/sources/core/time" />
+            <option value="$PROJECT_DIR$/sources/core/uikit" />
+            <option value="$PROJECT_DIR$/sources/core/vibration" />
+            <option value="$PROJECT_DIR$/sources/feature" />
+            <option value="$PROJECT_DIR$/sources/feature/analytics" />
+            <option value="$PROJECT_DIR$/sources/feature/error_handling" />
+            <option value="$PROJECT_DIR$/sources/feature/loan_details" />
+            <option value="$PROJECT_DIR$/sources/feature/loans" />
+            <option value="$PROJECT_DIR$/sources/feature/navigation" />
+            <option value="$PROJECT_DIR$/sources/feature/order_details" />
+            <option value="$PROJECT_DIR$/sources/feature/order_form" />
+            <option value="$PROJECT_DIR$/sources/feature/order_preview" />
+            <option value="$PROJECT_DIR$/sources/feature/orders" />
+            <option value="$PROJECT_DIR$/sources/feature/tabs" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
